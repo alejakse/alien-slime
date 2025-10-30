@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Goo Sample Log</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Caveat:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#7311d4",
+              "background-light": "#f7f6f8",
+              "background-dark": "#12151C",
+              "status-stable": "#00F2A9",
+              "status-mutating": "#FF2D95",
+              "status-active": "#6A0DAD",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk"],
+              "handwritten": ["Caveat", "cursive"],
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-hidden">
+<header class="sticky top-0 z-50 bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start text-white/50">
+<span class="material-symbols-outlined text-3xl">science</span>
+</div>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Sample Log</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">filter_list</span>
+</button>
+</div>
+</div>
+</header>
+<main class="relative flex-grow h-full w-full p-4 overflow-y-auto">
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.3),rgba(255,255,255,0))] opacity-30"></div>
+<div class="relative h-[1200px] w-full">
+<div class="absolute top-[2%] left-[5%] w-[30%] z-10 rotate-[-8deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-stable/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-stable/30" style="border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Abstract vibrant swirling colors of green and yellow goo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBULy66RDCPxsmHh0KH_BNwlXPHklbtkwenJmNmFGaWRQd5NzRzOMr7QAetraUvWHLaArWtv3E2G20bqpJ53Rqj8Im2GFVP4Jw1Pcb6IbxeMY8quThyODxGFOa3CkpzUCcRAUVEPT-SJQwLTAFtxElLkGCF8FU5ANAc_G4l85cf3LdxycpjbN-I-HIINvkkmr4jkktHGEz57u2gjrtRX2EXo4LwlbqeGm70J_sfyM4khGy6OIjEgm2v6ApRRMlKMoOcNauNZxGtcVQQ" style="border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-6">S-007</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-stable/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-stable ring-1 ring-status-stable/30 rotate-3">Stable</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[0%] left-[40%] w-[35%] rotate-[5deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-mutating/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[3/4] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-mutating/30" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Abstract fluid art with pink, purple, and blue colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRQILEmNxZCbbEjMkwdjgCVJ-i9QsjpPtdQ3kjX8rntIVPwgJQEEVjqhEJoSCPBZ3muYqblAVbwxjPE7zDPzfEcILq6WTUEwXCHcZQoK2ve6wPv2coPuI97JbVoshUPTlkuUEg5sD3pt7gT570wAwIhqERQIToqtY769fKIGRsJ6gO-R62pShF-pWKJfHCmpzgMHzJC8nos8UyFrZXePYONcK8EwnGOOM-lSgugeJElo3vTdj3wl9aoE4qCVoIDGKikjW2wPq6y2fG" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight rotate-3">S-113</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-mutating/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-mutating ring-1 ring-status-mutating/30 -rotate-2">Mutating</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[5%] right-[2%] w-[33%] rotate-[12deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-active/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[4/3] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-active/30" style="border-radius: 61% 39% 51% 49% / 46% 59% 41% 54%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Blue and purple gradient texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwZznDiT7xHCPHSZWED-GJe9m_mDLPaiSis9qUbCulOGuPRark7tQiBTHuJfyuDu843bFWKv2mrg279T018WBv07a1gFuC0Iu34tEaIkXX2NIH06DF7Yf9_KisYJHqwILSrz1VL6LL6p_vfyhjV753mz-BE9MZoY3ECwcHEKs2-OqCSsQvjc8tVWTo_AvqQ4IdQgVhiE6xVeOd2U-kfX97Bi_jRBIhtZ7yf5Y_xHO3jJ-NSDmDYR1qTKRZscvz2iKcvCXln2o7hR_s" style="border-radius: 61% 39% 51% 49% / 46% 59% 41% 54%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight rotate-3">S-088</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-active/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-active ring-1 ring-status-active/30 -rotate-2">Active</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[18%] left-[10%] w-[38%] rotate-[3deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-active/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[4/3] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-active/30" style="border-radius: 65% 35% 45% 55% / 55% 45% 55% 45%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Macro shot of deep purple and blue liquid with bubbles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl--9cBzsSnwSblVCB375rs13m-i3yuWOtqVbQIa-mrvRhWQJBwpJmrWBPf9Sfgg_edQTv9njk7KE_f-dbYwDa0GtefNGWPxRtk2duFTEGWA1ismHTZbD9vIHcAOLiDDIlxv-o4bKRYjkrm0y7edHeFS6zmZqerxSg5ZyQ_o1nPFf4L3b42SDES97POxJpmEqeaXIMw44K-QVAG6x3pQxscKUdJyt4OS-A5i7GVZuzWGbLnZUOaiCBTlWi5HirboJme_PPxMfkV969" style="border-radius: 65% 35% 45% 55% / 55% 45% 55% 45%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight rotate-2">XG-42</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-active/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-active ring-1 ring-status-active/30 -rotate-3">Active</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[16%] left-[50%] w-[28%] z-20 rotate-[-4deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-stable/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-stable/30" style="border-radius: 40% 60% 42% 58% / 58% 40% 60% 42%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Green and blue ink dropped in water, creating a cloud-like effect" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-3dZsXrEOhwafKS3ZYgikim7nOYoPddt8q-4BDKoQmTsmJQaoNFAGuwUvn3eJaRNYhuCSxHCG8_kLg3jnEkPXuXfpkhPYf9Hll4yRJ9V_RPI9UJVVVVU5YXNEnTbeGnTL3rryr6O75B8Z4pkeNv1PyLxABWVidxZvl3ybQ_VhSHtSZ6Cm4qAM2ARR-_vn46fHCYY8trv7xPbPivO5Yfw8iJxVGByEoLx5gau5sSrxeClQODLLhsIlbCbwzVYqRDiRXqhKOg75Nsd8" style="border-radius: 40% 60% 42% 58% / 58% 40% 60% 42%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-3">S-021</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-stable/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-stable ring-1 ring-status-stable/30 rotate-2">Stable</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[22%] right-[8%] w-[36%] rotate-[-15deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-mutating/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[3/4] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-mutating/30" style="border-radius: 35% 65% 58% 42% / 65% 41% 59% 35%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Vivid pink and red paint swirls in liquid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbGeXRm1VZuWcvcxldjxeabTWmN3GAup99KSt043fu9Ek9xNYetTRqfwRtKi8hZLmganHCai3_d4tYAgcLjVpf3F-ppbHy1-0LN-BqezqbsrF-ylLA2RXehFeTChGAmRY4UfAUBf_Iyg87boixhQcVTJdabtG5yS8JFFPZH7T7aBjgzHiHX5ganc-GbAUObpqjv3W0DkD_JGP9zhL9ygek43LQoeTQ9b8mU_QomUnYCK40uhzBuqfr3dfm3oIa52zuxB-UsTvg7Jna" style="border-radius: 35% 65% 58% 42% / 65% 41% 59% 35%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-2">BV-09</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-mutating/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-mutating ring-1 ring-status-mutating/30 rotate-3">Mutating</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[35%] left-[5%] w-[33%] rotate-[-10deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-stable/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[4/3] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-stable/30" style="border-radius: 51% 49% 48% 52% / 63% 50% 50% 37%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Abstract vibrant swirling colors of green and yellow goo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBULy66RDCPxsmHh0KH_BNwlXPHklbtkwenJmNmFGaWRQd5NzRzOMr7QAetraUvWHLaArWtv3E2G20bqpJ53Rqj8Im2GFVP4Jw1Pcb6IbxeMY8quThyODxGFOa3CkpzUCcRAUVEPT-SJQwLTAFtxElLkGCF8FU5ANAc_G4l85cf3LdxycpjbN-I-HIINvkkmr4jkktHGEz57u2gjrtRX2EXo4LwlbqeGm70J_sfyM4khGy6OIjEgm2v6ApRRMlKMoOcNauNZxGtcVQQ" style="border-radius: 51% 49% 48% 52% / 63% 50% 50% 37%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-3">S-015</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-stable/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-stable ring-1 ring-status-stable/30 rotate-2">Stable</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[33%] left-[42%] w-[30%] z-20 rotate-[8deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-gray-500/80 rounded-full blur-lg opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-gray-500/30" style="border-radius: 40% 60% 70% 30% / 49% 61% 39% 51%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-10" data-alt="Monochrome image of smoke or ink in water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuDdxsVdqAdD9sx3hRXU6aIRRDUkY_TXRtc4uCF74kpHmoTeZEdmGTwM6q2rsSLOSa2Yd83sh1zuAdKIUbPp3sL-5VlxO1VRUQJfrzP7yHdU5lulb1qdcrUfn8Vvmntyp-rBgxKFmtA2kuI-D4CgcyR6o0elnOhMpCX1gosWNBz-YCjvjx53HhwSjZumBQ46-Lkg_AIHHwGLXOAKW5vLOw0zCnuPB9Bi2syT1l4fhqE5WuzXv5fx4fR0k0rwQT7Fv32B9I6aS8yX50" style="border-radius: 40% 60% 70% 30% / 49% 61% 39% 51%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-gray-300 text-base font-bold leading-tight rotate-6">C-12</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-gray-500/10 px-2 py-0.5 text-xs font-handwritten font-bold text-gray-400 ring-1 ring-gray-500/30 -rotate-3">Terminated</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[40%] right-[-2%] w-[34%] rotate-[20deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-active/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[3/4] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-active/30" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Macro shot of deep purple and blue liquid with bubbles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl--9cBzsSnwSblVCB375rs13m-i3yuWOtqVbQIa-mrvRhWQJBwpJmrWBPf9Sfgg_edQTv9njk7KE_f-dbYwDa0GtefNGWPxRtk2duFTEGWA1ismHTZbD9vIHcAOLiDDIlxv-o4bKRYjkrm0y7edHeFS6zmZqerxSg5ZyQ_o1nPFf4L3b42SDES97POxJpmEqeaXIMw44K-QVAG6x3pQxscKUdJyt4OS-A5i7GVZuzWGbLnZUOaiCBTlWi5HirboJme_PPxMfkV969" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight rotate-2">XG-58</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-active/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-active ring-1 ring-status-active/30 -rotate-3">Active</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[50%] left-[-2%] w-[32%] z-30 rotate-[15deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-mutating/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-mutating/30" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Abstract fluid art with pink, purple, and blue colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRQILEmNxZCbbEjMkwdjgCVJ-i9QsjpPtdQ3kjX8rntIVPwgJQEEVjqhEJoSCPBZ3muYqblAVbwxjPE7zDPzfEcILq6WTUEwXCHcZQoK2ve6wPv2coPuI97JbVoshUPTlkuUEg5sD3pt7gT570wAwIhqERQIToqtY769fKIGRsJ6gO-R62pShF-pWKJfHCmpzgMHzJC8nos8UyFrZXePYONcK8EwnGOOM-lSgugeJElo3vTdj3wl9aoE4qCVoIDGKikjW2wPq6y2fG" style="border-radius: 55% 45% 50% 50% / 40% 60% 40% 60%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight rotate-3">S-182</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-mutating/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-mutating ring-1 ring-status-mutating/30 -rotate-2">Mutating</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[53%] left-[30%] w-[35%] rotate-[-5deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-stable/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[4/3] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-stable/30" style="border-radius: 40% 60% 42% 58% / 58% 40% 60% 42%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Green and blue ink dropped in water, creating a cloud-like effect" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-3dZsXrEOhwafKS3ZYgikim7nOYoPddt8q-4BDKoQmTsmJQaoNFAGuwUvn3eJaRNYhuCSxHCG8_kLg3jnEkPXuXfpkhPYf9Hll4yRJ9V_RPI9UJVVVVU5YXNEnTbeGnTL3rryr6O75B8Z4pkeNv1PyLxABWVidxZvl3ybQ_VhSHtSZ6Cm4qAM2ARR-_vn46fHCYY8trv7xPbPivO5Yfw8iJxVGByEoLx5gau5sSrxeClQODLLhsIlbCbwzVYqRDiRXqhKOg75Nsd8" style="border-radius: 40% 60% 42% 58% / 58% 40% 60% 42%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-3">S-034</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-stable/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-stable ring-1 ring-status-stable/30 rotate-2">Stable</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[58%] right-[5%] w-[31%] rotate-[10deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-active/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-active/30" style="border-radius: 65% 35% 45% 55% / 55% 45% 55% 45%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Blue and purple gradient texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwZznDiT7xHCPHSZWED-GJe9m_mDLPaiSis9qUbCulOGuPRark7tQiBTHuJfyuDu843bFWKv2mrg279T018WBv07a1gFuC0Iu34tEaIkXX2NIH06DF7Yf9_KisYJHqwILSrz1VL6LL6p_vfyhjV753mz-BE9MZoY3ECwcHEKs2-OqCSsQvjc8tVWTo_AvqQ4IdQgVhiE6xVeOd2U-kfX97Bi_jRBIhtZ7yf5Y_xHO3jJ-NSDmDYR1qTKRZscvz2iKcvCXln2o7hR_s" style="border-radius: 65% 35% 45% 55% / 55% 45% 55% 45%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-6">S-091</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-active/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-active ring-1 ring-status-active/30 rotate-3">Active</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[68%] left-[8%] w-[38%] rotate-[-12deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-mutating/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-[3/4] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-mutating/30" style="border-radius: 35% 65% 58% 42% / 65% 41% 59% 35%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Vivid pink and red paint swirls in liquid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbGeXRm1VZuWcvcxldjxeabTWmN3GAup99KSt043fu9Ek9xNYetTRqfwRtKi8hZLmganHCai3_d4tYAgcLjVpf3F-ppbHy1-0LN-BqezqbsrF-ylLA2RXehFeTChGAmRY4UfAUBf_Iyg87boixhQcVTJdabtG5yS8JFFPZH7T7aBjgzHiHX5ganc-GbAUObpqjv3W0DkD_JGP9zhL9ygek43LQoeTQ9b8mU_QomUnYCK40uhzBuqfr3dfm3oIa52zuxB-UsTvg7Jna" style="border-radius: 35% 65% 58% 42% / 65% 41% 59% 35%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-2">BV-14</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-mutating/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-mutating ring-1 ring-status-mutating/30 rotate-3">Mutating</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[65%] left-[50%] w-[34%] z-30 rotate-[6deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-gray-500/80 rounded-full blur-lg opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+<div class="relative aspect-[4/3] flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-gray-500/30" style="border-radius: 40% 60% 70% 30% / 49% 61% 39% 51%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-10" data-alt="Monochrome image of smoke or ink in water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuDdxsVdqAdD9sx3hRXU6aIRRDUkY_TXRtc4uCF74kpHmoTeZEdmGTwM6q2rsSLOSa2Yd83sh1zuAdKIUbPp3sL-5VlxO1VRUQJfrzP7yHdU5lulb1qdcrUfn8Vvmntyp-rBgxKFmtA2kuI-D4CgcyR6o0elnOhMpCX1gosWNBz-YCjvjx53HhwSjZumBQ46-Lkg_AIHHwGLXOAKW5vLOw0zCnuPB9Bi2syT1l4fhqE5WuzXv5fx4fR0k0rwQT7Fv32B9I6aS8yX50" style="border-radius: 40% 60% 70% 30% / 49% 61% 39% 51%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-gray-300 text-base font-bold leading-tight rotate-6">C-18</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-gray-500/10 px-2 py-0.5 text-xs font-handwritten font-bold text-gray-400 ring-1 ring-gray-500/30 -rotate-3">Terminated</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-[78%] right-[2%] w-[30%] rotate-[-8deg]">
+<div class="group cursor-pointer">
+<div class="absolute inset-0 bg-status-stable/80 rounded-full blur-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+<div class="relative aspect-square flex flex-col gap-1 items-center justify-center bg-background-dark/50 backdrop-blur-sm p-2 border border-status-stable/30" style="border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="Abstract vibrant swirling colors of green and yellow goo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBULy66RDCPxsmHh0KH_BNwlXPHklbtkwenJmNmFGaWRQd5NzRzOMr7QAetraUvWHLaArWtv3E2G20bqpJ53Rqj8Im2GFVP4Jw1Pcb6IbxeMY8quThyODxGFOa3CkpzUCcRAUVEPT-SJQwLTAFtxElLkGCF8FU5ANAc_G4l85cf3LdxycpjbN-I-HIINvkkmr4jkktHGEz57u2gjrtRX2EXo4LwlbqeGm70J_sfyM4khGy6OIjEgm2v6ApRRMlKMoOcNauNZxGtcVQQ" style="border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;"/>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<p class="font-handwritten text-white text-lg font-bold leading-tight -rotate-6">S-042</p>
+<div class="mt-1 flex items-center justify-center gap-1 rounded-full bg-status-stable/10 px-2 py-0.5 text-xs font-handwritten font-bold text-status-stable ring-1 ring-status-stable/30 rotate-3">Stable</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
